@@ -1,0 +1,3578 @@
+
+===== existing
+daraz.pk                 sitemap-no-price
+symbios.pk               no-products
+homeshopping.pk          no-products
+shophive.com             no-products
+priceoye.pk              sitemap-no-price
+telemart.pk              shopify
+highfy.pk                shopify
+galaxy.pk                unreachable/refused
+paklap.pk                unreachable/refused
+zahcomputers.pk          sitemap-no-price
+hummart.com              unreachable/refused
+
+===== local
+alfatah.pk               shopify
+outfitters.com.pk        shopify
+servis.pk                shopify
+stylo.pk                 shopify
+chasevalue.pk            shopify
+limelight.pk             shopify
+sapphireonline.pk        sitemap-no-price
+junaidjamshed.com        shopify
+gulahmedshop.com         shopify
+dawlance.com.pk          unreachable/refused
+vmart.pk                 shopify
+khaadi.com               no-products
+breakout.com.pk          sitemap+price
+ndure.com                shopify
+bata.com.pk              shopify
+alkaramstudio.com        shopify
+nishatlinen.com          shopify
+bonanzasatrangi.com      shopify
+saeedghani.pk            shopify
+hushpuppies.com.pk       shopify
+metro-online.pk          sitemap-no-price
+imtiaz.com.pk            sitemap-no-price
+springs.com.pk           sitemap-no-price
+xcessorieshub.pk         unreachable/refused
+hafeezcenter.pk          unreachable/refused
+rbtechngames.com         woo
+interwood.pk             shopify
+habitt.com               shopify
+elo.pk                   unreachable/refused
+jdot.com                 unreachable/refused
+generation.com.pk        shopify
+beechtree.pk             shopify
+almirah.com.pk           shopify
+dermapk.com              unreachable/refused
+trendify.pk              shopify
+laam.pk                  sitemap-no-price
+mobilezmarket.com        no-products
+shopon.pk                no-products
+qmart.pk                 woo
+greenvalley.pk           shopify
+pakistanstationery.com   unreachable/refused
+readings.com.pk          no-products
+libertybooks.com         shopify
+babyplanet.pk            shopify
+toystore.pk              unreachable/refused
+hamdard.com.pk           no-products
+dvago.pk                 sitemap-no-price
+sehat.com.pk             no-products
+emart.pk                 no-products
+orient.com.pk            sitemap+price
+haier.com.pk             unreachable/refused
+pel.com.pk               sitemap-no-price
+kenwood.com.pk           unreachable/refused
+anexpakistan.com         unreachable/refused
+westpointpakistan.com    unreachable/refused
+
+===== international
+ubuy.com.pk              unreachable/refused
+desertcart.pk            sitemap-no-price
+aliexpress.com           sitemap-no-price
+amazon.com               no-products
+amazon.ae                no-products
+ebay.com                 no-products
+noon.com                 unreachable/refused
+newegg.com               no-products
+banggood.com             unreachable/refused
+microless.com            unreachable/refused
+bhphotovideo.com         no-products
+walmart.com              sitemap-no-price
+temu.com                 no-products
+sharafdg.com             unreachable/refused
+carrefouruae.com         no-products
+jumia.com.eg             sitemap-no-price
+lazada.com.my            sitemap-no-price
+shein.com                no-products
+
+===== details
+{
+ "existing": [
+  {
+   "domain": "daraz.pk",
+   "robots_try": [
+    [
+     "https://www.daraz.pk",
+     200,
+     1.5
+    ]
+   ],
+   "base": "https://www.daraz.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.daraz.pk/sitemap-brand-all.xml",
+     "https://www.daraz.pk/sitemap-category-all.xml",
+     "https://www.daraz.pk/sitemap-product-all.xml",
+     "https://www.daraz.pk/sitemap-shop-all.xml",
+     "https://www.daraz.pk/sitemap-tag-all.xml",
+     "https://www.daraz.pk/sitemap-tag-goodsearch-all.xml",
+     "https://www.daraz.pk/sitemap-brand-all-1.xml.gz",
+     "https://www.daraz.pk/sitemap-category-all-1.xml.gz",
+     "https://www.daraz.pk/sitemap-category-all-2.xml.gz"
+    ],
+    "url_count": 17893,
+    "url_sample": [
+     "https://www.daraz.pk/gs-caltex/",
+     "https://www.daraz.pk/london/",
+     "https://www.daraz.pk/matrix-pharma-(pvt)-ltd-199807/",
+     "https://www.daraz.pk/dadu-124531047/"
+    ]
+   },
+   "page": {
+    "url": "https://www.daraz.pk/homeimprovement-cleaning-products-371/",
+    "status": 200,
+    "secs": 1.5,
+    "bytes": 148504,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "symbios.pk",
+   "robots_try": [
+    [
+     "https://www.symbios.pk",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.symbios.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "homeshopping.pk",
+   "robots_try": [
+    [
+     "https://www.homeshopping.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.homeshopping.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "shophive.com",
+   "robots_try": [
+    [
+     "https://www.shophive.com",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.shophive.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "priceoye.pk",
+   "robots_try": [
+    [
+     "https://www.priceoye.pk",
+     200,
+     0.5
+    ]
+   ],
+   "base": "https://www.priceoye.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://priceoye.pk/sitemap/sitemap-index.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 5,
+    "url_sample": [
+     "https://priceoye.pk/sitemap/sitemap-static-pages.xml",
+     "https://priceoye.pk/sitemap/sitemap-category.xml",
+     "https://priceoye.pk/sitemap/sitemap-product.xml",
+     "https://priceoye.pk/sitemap/sitemap-product-compare.xml"
+    ]
+   },
+   "page": {
+    "url": "https://priceoye.pk/sitemap/sitemap-product-compare.xml",
+    "status": 200,
+    "secs": 0.7,
+    "bytes": 142002,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "telemart.pk",
+   "robots_try": [
+    [
+     "https://www.telemart.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.telemart.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.telex.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Ugreen CD359 Nexode Robot 30W PD GaNTech Charge",
+      "4699.00",
+      "Physical Product"
+     ],
+     [
+      "Ugreen 30W 2-Port GaN Fast Charger 65025",
+      "3799.00",
+      "Physical Product"
+     ],
+     [
+      "Ugreen 45w Gan Infinity USB-C Wall Adapter 65050B",
+      "3599.00",
+      "Physical Product"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.telex.pk/sitemap_agentic_discovery.xml",
+     "https://www.telex.pk/sitemap_products_1.xml?from=9428079706332&to=9461103788252",
+     "https://www.telex.pk/sitemap_products_2.xml?from=9461107228892&to=9489838178524",
+     "https://www.telex.pk/sitemap_products_3.xml?from=9489840668892&to=9504664682716",
+     "https://www.telex.pk/sitemap_products_4.xml?from=9504665272540&to=9527206052060",
+     "https://www.telex.pk/sitemap_products_5.xml?from=9527228661980&to=9570774384860",
+     "https://www.telex.pk/sitemap_products_6.xml?from=9570774843612&to=9604862574812",
+     "https://www.telex.pk/sitemap_products_7.xml?from=9604864671964&to=9628491776220",
+     "https://www.telex.pk/sitemap_products_8.xml?from=9628492595420&to=15405635436764",
+     "https://www.telex.pk/sitemap_products_9.xml?from=15405642842332&to=15446670147804",
+     "https://www.telex.pk/sitemap_products_10.xml?from=15446670475484&to=15458412724444",
+     "https://www.telex.pk/sitemap_products_11.xml?from=15458416296156&to=15523901898972"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://www.telex.pk/agents.md",
+     "https://www.telex.pk/",
+     "https://www.telex.pk/products/infinix-hot-60i-dual-sim-with-official-warranty",
+     "https://www.telex.pk/products/infinix-note-50-pro-dual-sim-with-official-warranty"
+    ]
+   },
+   "page": {
+    "url": "https://www.telex.pk/products/westpoint-wf-545-citrus-juicer-with-official-warranty",
+    "status": 200,
+    "secs": 2.4,
+    "bytes": 694396,
+    "price": 6099.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "highfy.pk",
+   "robots_try": [
+    [
+     "https://www.highfy.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.highfy.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://highfy.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Dr.Althea - Gentle Pore Cleansing Oil 150ml",
+      "5499.00",
+      "Cleansers"
+     ],
+     [
+      "Dyson - Airwrap i.d. Multi-Styler And Dryer Straight + Wavy HS08 Ceramic Pink",
+      "199500.00",
+      "Hair Dryers"
+     ],
+     [
+      "NYLA - Grow & Glow Hair Oil",
+      "1950.00",
+      "Oil & Serums"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://highfy.pk/sitemap_agentic_discovery.xml",
+     "https://highfy.pk/sitemap_products_1.xml?from=6738027610319&to=7152223879375",
+     "https://highfy.pk/sitemap_products_2.xml?from=7152224108751&to=7294625677519",
+     "https://highfy.pk/sitemap_products_3.xml?from=7294627381455&to=7524240359631",
+     "https://highfy.pk/sitemap_products_4.xml?from=7524275060943&to=7611504951503",
+     "https://highfy.pk/sitemap_products_5.xml?from=7611505344719&to=7670016704719",
+     "https://highfy.pk/sitemap_products_6.xml?from=7670016737487&to=7765077000399",
+     "https://highfy.pk/sitemap_products_7.xml?from=7765147058383&to=7841881882831",
+     "https://highfy.pk/sitemap_products_8.xml?from=7841882407119&to=7928824135887",
+     "https://highfy.pk/sitemap_products_9.xml?from=7928824168655&to=7966585356495",
+     "https://highfy.pk/sitemap_products_10.xml?from=7966585389263&to=8003516367055",
+     "https://highfy.pk/sitemap_pages_1.xml?from=82394349775&to=96595280079"
+    ],
+    "url_count": 3000,
+    "url_sample": [
+     "https://highfy.pk/agents.md",
+     "https://highfy.pk/",
+     "https://highfy.pk/products/fauxfilter-foundation-cheesecake-250g",
+     "https://highfy.pk/products/durex-condoms-12s-invisible"
+    ]
+   },
+   "page": {
+    "url": "https://highfy.pk/products/dove-conditioner-hairfall-rescue-180ml",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 710641,
+    "price": 620.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "galaxy.pk",
+   "robots_try": [
+    [
+     "https://www.galaxy.pk",
+     403,
+     0.1
+    ],
+    [
+     "https://galaxy.pk",
+     403,
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "paklap.pk",
+   "robots_try": [
+    [
+     "https://www.paklap.pk",
+     403,
+     0.1
+    ],
+    [
+     "https://paklap.pk",
+     403,
+     0.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "zahcomputers.pk",
+   "robots_try": [
+    [
+     "https://www.zahcomputers.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.zahcomputers.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://zahcomputers.pk/sitemap_index.xml"
+   ],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://zahcomputers.pk/page-sitemap.xml",
+     "https://zahcomputers.pk/post-sitemap.xml",
+     "https://zahcomputers.pk/category-sitemap.xml",
+     "https://zahcomputers.pk/brand-sitemap.xml",
+     "https://zahcomputers.pk/attribute-sitemap.xml",
+     "https://zahcomputers.pk/video-sitemap.xml",
+     "https://zahcomputers.pk/product-sitemap1.xml",
+     "https://zahcomputers.pk/product-sitemap2.xml",
+     "https://zahcomputers.pk/product-sitemap3.xml",
+     "https://zahcomputers.pk/product-sitemap4.xml",
+     "https://zahcomputers.pk/product-sitemap5.xml",
+     "https://zahcomputers.pk/product_tag-sitemap1.xml"
+    ],
+    "url_count": 762,
+    "url_sample": [
+     "https://zahcomputers.pk/",
+     "https://zahcomputers.pk/shop/",
+     "https://zahcomputers.pk/brands/",
+     "https://zahcomputers.pk/blog/"
+    ]
+   },
+   "page": {
+    "url": "https://zahcomputers.pk/blog/intel-core-i9-12900t/",
+    "status": 403,
+    "secs": 0.0,
+    "bytes": 0
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "hummart.com",
+   "robots_try": [
+    [
+     "https://www.hummart.com",
+     "TimeoutError",
+     15.1
+    ],
+    [
+     "https://hummart.com",
+     "TimeoutError",
+     15.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  }
+ ],
+ "local": [
+  {
+   "domain": "alfatah.pk",
+   "robots_try": [
+    [
+     "https://www.alfatah.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.alfatah.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://alfatah.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "VESELINE BODY OIL COCOA RADIANT 200 ML",
+      "1995.00",
+      ""
+     ],
+     [
+      "VASELINE LIP THERAPY QUEEN BEE  7G",
+      "495.00",
+      ""
+     ],
+     [
+      "VASELINE LIP THERAPY DERMA PROTECTION 3G",
+      "1395.00",
+      ""
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://alfatah.pk/sitemap_agentic_discovery.xml",
+     "https://alfatah.pk/sitemap_products_1.xml?from=8459378589984&to=8459496653088",
+     "https://alfatah.pk/sitemap_products_2.xml?from=8459496784160&to=8459595710752",
+     "https://alfatah.pk/sitemap_products_3.xml?from=8459595743520&to=8459680219424",
+     "https://alfatah.pk/sitemap_products_4.xml?from=8459680252192&to=8459844256032",
+     "https://alfatah.pk/sitemap_products_5.xml?from=8459844321568&to=8459948818720",
+     "https://alfatah.pk/sitemap_products_6.xml?from=8459948884256&to=8460157255968",
+     "https://alfatah.pk/sitemap_products_7.xml?from=8460157419808&to=8460394660128",
+     "https://alfatah.pk/sitemap_products_8.xml?from=8460394758432&to=8460526420256",
+     "https://alfatah.pk/sitemap_products_9.xml?from=8460526551328&to=8482807644448",
+     "https://alfatah.pk/sitemap_products_10.xml?from=8482807677216&to=8516930699552",
+     "https://alfatah.pk/sitemap_products_11.xml?from=8516930732320&to=8517051547936"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://alfatah.pk/agents.md",
+     "https://alfatah.pk/",
+     "https://alfatah.pk/products/0038-fresh-pakori-small-250gm",
+     "https://alfatah.pk/products/0037-fresh-pakori-large-500gm"
+    ]
+   },
+   "page": {
+    "url": "https://alfatah.pk/products/cool-cool-baby-wipes-64-8s",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 1397589,
+    "price": 545.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "outfitters.com.pk",
+   "robots_try": [
+    [
+     "https://www.outfitters.com.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.outfitters.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://outfitters.com.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Low-Top Mesh Sneakers",
+      "4990.00",
+      "CLOSED SHOES"
+     ],
+     [
+      "Printed Button Up Blouse",
+      "2690.00",
+      "SHIRTS/BLOUSES"
+     ],
+     [
+      "Striped T-Shirt",
+      "3490.00",
+      "TEES"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://outfitters.com.pk/sitemap_agentic_discovery.xml",
+     "https://outfitters.com.pk/sitemap_products_1.xml?from=7945084600511&to=8310605512895",
+     "https://outfitters.com.pk/sitemap_products_2.xml?from=8310605578431&to=8487906836671",
+     "https://outfitters.com.pk/sitemap_products_3.xml?from=8487906902207&to=9599550881983",
+     "https://outfitters.com.pk/sitemap_products_4.xml?from=9599551013055&to=15537272815807",
+     "https://outfitters.com.pk/sitemap_pages_1.xml?from=1262354443&to=144527130815",
+     "https://outfitters.com.pk/sitemap_collections_1.xml?from=56308629617&to=493835288767",
+     "https://outfitters.com.pk/sitemap_blogs_1.xml"
+    ],
+    "url_count": 3007,
+    "url_sample": [
+     "https://outfitters.com.pk/agents.md",
+     "https://outfitters.com.pk/",
+     "https://outfitters.com.pk/products/f0155-309",
+     "https://outfitters.com.pk/products/f0248-310"
+    ]
+   },
+   "page": {
+    "url": "https://outfitters.com.pk/products/f1362-506",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 978531,
+    "price": 990.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "servis.pk",
+   "robots_try": [
+    [
+     "https://www.servis.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.servis.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://servis.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Men Casual Shoes",
+      "4124.00",
+      "Men-Casual Shoes"
+     ],
+     [
+      "Men Moccs",
+      "9749.00",
+      "Men-Formal"
+     ],
+     [
+      "Men Moccs",
+      "9749.00",
+      "Men-Formal"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://servis.pk/sitemap_agentic_discovery.xml",
+     "https://servis.pk/sitemap_products_1.xml?from=2617304219766&to=7835284308086",
+     "https://servis.pk/sitemap_products_2.xml?from=7835284340854&to=8212065190006",
+     "https://servis.pk/sitemap_products_3.xml?from=8212065222774&to=9170388418678",
+     "https://servis.pk/sitemap_pages_1.xml?from=24748359798&to=125202792566",
+     "https://servis.pk/sitemap_collections_1.xml?from=82487640182&to=351473139830",
+     "https://servis.pk/sitemap_blogs_1.xml",
+     "https://servis.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 2753,
+    "url_sample": [
+     "https://servis.pk/agents.md",
+     "https://servis.pk/",
+     "https://servis.pk/products/m-mv-0200139-tan",
+     "https://servis.pk/products/m-mv-0250031-black"
+    ]
+   },
+   "page": {
+    "url": "https://servis.pk/products/pcm401000706-white",
+    "status": 200,
+    "secs": 0.2,
+    "bytes": 266259,
+    "price": 4000.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "stylo.pk",
+   "robots_try": [
+    [
+     "https://www.stylo.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.stylo.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://stylo.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Golden Pumps For Ladies WN1614",
+      "6720.00",
+      "Pumps"
+     ],
+     [
+      "Khaki Moccasin For Ladies WN4685",
+      "5930.00",
+      "Moccasin"
+     ],
+     [
+      "Coffee Moccasin For Ladies WN4685",
+      "5930.00",
+      "Moccasin"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://stylo.pk/sitemap_agentic_discovery.xml",
+     "https://stylo.pk/sitemap_products_1.xml?from=5835832590502&to=7691481153702",
+     "https://stylo.pk/sitemap_products_2.xml?from=7691481317542&to=7812371513510",
+     "https://stylo.pk/sitemap_products_3.xml?from=7812371644582&to=7927252910246",
+     "https://stylo.pk/sitemap_products_4.xml?from=7927253008550&to=8181775958182",
+     "https://stylo.pk/sitemap_products_5.xml?from=8181776416934&to=8293624414374",
+     "https://stylo.pk/sitemap_products_6.xml?from=8293624447142&to=8333422035110",
+     "https://stylo.pk/sitemap_products_7.xml?from=8333422264486&to=8361377824934",
+     "https://stylo.pk/sitemap_products_8.xml?from=8361377923238&to=8387764879526",
+     "https://stylo.pk/sitemap_products_9.xml?from=8387765108902&to=8418601238694",
+     "https://stylo.pk/sitemap_products_10.xml?from=8418601402534&to=8438509895846",
+     "https://stylo.pk/sitemap_products_11.xml?from=8438510059686&to=8468138295462"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://stylo.pk/agents.md",
+     "https://stylo.pk/",
+     "https://stylo.pk/products/black-color-plain-tights-pn2060",
+     "https://stylo.pk/products/maroon-color-plain-tights-pn2060"
+    ]
+   },
+   "page": {
+    "url": "https://stylo.pk/products/babies-white-casual-booties-kd7730",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 546462,
+    "price": 200.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "chasevalue.pk",
+   "robots_try": [
+    [
+     "https://www.chasevalue.pk",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.chasevalue.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://chasevalue.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Eminent Newborn Boys Full Sleeves Romper - Navy Blue",
+      "1499.00",
+      "Newborn Boys Rompers"
+     ],
+     [
+      "Eminent Newborn Boys Full Sleeves Romper - Black",
+      "1499.00",
+      "Newborn Boys Rompers"
+     ],
+     [
+      "Men’s Woven Boxer",
+      "399.00",
+      "Men's Underwear"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://chasevalue.pk/sitemap_agentic_discovery.xml",
+     "https://chasevalue.pk/sitemap_products_1.xml?from=3563282890829&to=3563487920205",
+     "https://chasevalue.pk/sitemap_products_2.xml?from=3563487985741&to=3563589107789",
+     "https://chasevalue.pk/sitemap_products_3.xml?from=3563589140557&to=3613263921229",
+     "https://chasevalue.pk/sitemap_products_4.xml?from=3613263986765&to=3653905743949",
+     "https://chasevalue.pk/sitemap_products_5.xml?from=3653912330317&to=3734277423181",
+     "https://chasevalue.pk/sitemap_products_6.xml?from=3734278504525&to=4160004292685",
+     "https://chasevalue.pk/sitemap_products_7.xml?from=4160082280525&to=4346655178829",
+     "https://chasevalue.pk/sitemap_products_8.xml?from=4346659864653&to=4437094105165",
+     "https://chasevalue.pk/sitemap_products_9.xml?from=4437097447501&to=4486047531085",
+     "https://chasevalue.pk/sitemap_products_10.xml?from=4486065586253&to=4521497100365",
+     "https://chasevalue.pk/sitemap_products_11.xml?from=4521497886797&to=4576165232717"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://chasevalue.pk/agents.md",
+     "https://chasevalue.pk/",
+     "https://chasevalue.pk/products/ane-juicer-blender-gl176177",
+     "https://chasevalue.pk/products/perfume-burberry-brit-100ml"
+    ]
+   },
+   "page": {
+    "url": "https://chasevalue.pk/products/bold-life-electric-120ml",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 796837,
+    "price": 525.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "limelight.pk",
+   "robots_try": [
+    [
+     "https://www.limelight.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.limelight.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.limelight.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Khaddar Shirt (Unstitched)",
+      "1189.30",
+      "Unstitched Printed"
+     ],
+     [
+      "Woolen Blend Shawl",
+      "2999.00",
+      "Headwear"
+     ],
+     [
+      "3 Piece Slub Khaddar Suit- Embroidered (Unstitched)",
+      "3745.00",
+      "Unstitched Embroidered"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.limelight.pk/sitemap_agentic_discovery.xml",
+     "https://www.limelight.pk/sitemap_products_1.xml?from=510166106142&to=8488863203416",
+     "https://www.limelight.pk/sitemap_products_2.xml?from=8488866742360&to=8650690592856",
+     "https://www.limelight.pk/sitemap_products_3.xml?from=8650700456024&to=8729835208792",
+     "https://www.limelight.pk/sitemap_products_4.xml?from=8729835405400&to=8864913424472",
+     "https://www.limelight.pk/sitemap_products_5.xml?from=8864913522776&to=15443250643032",
+     "https://www.limelight.pk/sitemap_products_6.xml?from=15443250806872&to=15619326017624",
+     "https://www.limelight.pk/sitemap_pages_1.xml?from=4822564894&to=107150213208",
+     "https://www.limelight.pk/sitemap_collections_1.xml?from=20884357150&to=515904700504",
+     "https://www.limelight.pk/sitemap_blogs_1.xml",
+     "https://www.limelight.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 3007,
+    "url_sample": [
+     "https://www.limelight.pk/agents.md",
+     "https://www.limelight.pk/",
+     "https://www.limelight.pk/products/dp004-fre-crl",
+     "https://www.limelight.pk/products/embroidered-trouser-2"
+    ]
+   },
+   "page": {
+    "url": "https://www.limelight.pk/products/i9931bz-sml-582",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 567630,
+    "price": 4250.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "sapphireonline.pk",
+   "robots_try": [
+    [
+     "https://www.sapphireonline.pk",
+     200,
+     0.8
+    ]
+   ],
+   "base": "https://www.sapphireonline.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://pk.sapphireonline.pk/sitemap_1.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 614,
+    "url_sample": [
+     "https://pk.sapphireonline.pk/collections/woman-fabric-glossary",
+     "https://pk.sapphireonline.pk/collections/luxury-collection",
+     "https://pk.sapphireonline.pk/collections/mens-unstitched-cotton",
+     "https://pk.sapphireonline.pk/collections/mens-unstitched-intermix-25"
+    ]
+   },
+   "page": {
+    "url": "https://pk.sapphireonline.pk/blog/ditsy-floral-dresses.html",
+    "status": 200,
+    "secs": 0.2,
+    "bytes": 204415,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "junaidjamshed.com",
+   "robots_try": [
+    [
+     "https://www.junaidjamshed.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.junaidjamshed.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.junaidjamshed.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Green Embroidered Karandi Unstitched 3Pc",
+      "12990.00",
+      "Women Division"
+     ],
+     [
+      "Brown Yarn Dyed Jacquard Unstitched 3Pc",
+      "10990.00",
+      "Women Division"
+     ],
+     [
+      "Purple Yarn Dyed Jacquard Unstitched 3Pc",
+      "10990.00",
+      "Women Division"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.junaidjamshed.com/sitemap_agentic_discovery.xml",
+     "https://www.junaidjamshed.com/sitemap_products_1.xml?from=15278293483680&to=15279397961888",
+     "https://www.junaidjamshed.com/sitemap_products_2.xml?from=15279397994656&to=15279451373728",
+     "https://www.junaidjamshed.com/sitemap_products_3.xml?from=15279451406496&to=15279503376544",
+     "https://www.junaidjamshed.com/sitemap_products_4.xml?from=15279503409312&to=15279540076704",
+     "https://www.junaidjamshed.com/sitemap_products_5.xml?from=15279540109472&to=15279587000480",
+     "https://www.junaidjamshed.com/sitemap_products_6.xml?from=15279587033248&to=15280073244832",
+     "https://www.junaidjamshed.com/sitemap_products_7.xml?from=15280073310368&to=15280110239904",
+     "https://www.junaidjamshed.com/sitemap_products_8.xml?from=15280110272672&to=15280154116256",
+     "https://www.junaidjamshed.com/sitemap_products_9.xml?from=15280154149024&to=15280223846560",
+     "https://www.junaidjamshed.com/sitemap_products_10.xml?from=15280223879328&to=15280262873248",
+     "https://www.junaidjamshed.com/sitemap_products_11.xml?from=15280262906016&to=15280466526368"
+    ],
+    "url_count": 3000,
+    "url_sample": [
+     "https://www.junaidjamshed.com/agents.md",
+     "https://www.junaidjamshed.com/",
+     "https://www.junaidjamshed.com/products/j-exclusive",
+     "https://www.junaidjamshed.com/products/essence"
+    ]
+   },
+   "page": {
+    "url": "https://www.junaidjamshed.com/products/grey-blendedunstitched-kameez-shalwar-fabric-jjms-2381",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 1057082,
+    "price": 4210.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "gulahmedshop.com",
+   "robots_try": [
+    [
+     "https://www.gulahmedshop.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.gulahmedshop.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.gulahmedshop.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Taupe Jacquard Comforter Set",
+      "31684.00",
+      "Ideas Home"
+     ],
+     [
+      "Junior Boy Green",
+      "756.00",
+      "Salt"
+     ],
+     [
+      "Ideas Pulse Deo For Women",
+      "850.00",
+      "Fragrances"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.gulahmedshop.com/sitemap_agentic_discovery.xml",
+     "https://www.gulahmedshop.com/sitemap_products_1.xml?from=8065981874223&to=8066028142639",
+     "https://www.gulahmedshop.com/sitemap_products_2.xml?from=8066028175407&to=8066061467695",
+     "https://www.gulahmedshop.com/sitemap_products_3.xml?from=8066061500463&to=8066098757679",
+     "https://www.gulahmedshop.com/sitemap_products_4.xml?from=8066098790447&to=8066132017199",
+     "https://www.gulahmedshop.com/sitemap_products_5.xml?from=8066132049967&to=8066165145647",
+     "https://www.gulahmedshop.com/sitemap_products_6.xml?from=8066165178415&to=8066198241327",
+     "https://www.gulahmedshop.com/sitemap_products_7.xml?from=8066198274095&to=8066231468079",
+     "https://www.gulahmedshop.com/sitemap_products_8.xml?from=8066231500847&to=8066268397615",
+     "https://www.gulahmedshop.com/sitemap_products_9.xml?from=8066268430383&to=8066302246959",
+     "https://www.gulahmedshop.com/sitemap_products_10.xml?from=8066302279727&to=8066338848815",
+     "https://www.gulahmedshop.com/sitemap_products_11.xml?from=8066338881583&to=8066373255215"
+    ],
+    "url_count": 202,
+    "url_sample": [
+     "https://www.gulahmedshop.com/agents.md",
+     "https://www.gulahmedshop.com/",
+     "https://www.gulahmedshop.com/products/mentor-rame-deo-for-men",
+     "https://www.gulahmedshop.com/products/epic-4-perfume-for-women"
+    ]
+   },
+   "page": {
+    "url": "https://www.gulahmedshop.com/products/women-black-slipper-ifs-slp25-011",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 532286,
+    "price": 2245.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "dawlance.com.pk",
+   "robots_try": [
+    [
+     "https://www.dawlance.com.pk",
+     403,
+     0.1
+    ],
+    [
+     "https://dawlance.com.pk",
+     "URLError",
+     0.3
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "vmart.pk",
+   "robots_try": [
+    [
+     "https://www.vmart.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.vmart.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://vmart.pk/sitemap.xml",
+    "https://vmart.pk/vendors-sitemap.xml",
+    "https://vmart.pk/sitemap.xml",
+    "https://vmart.pk/vendors-sitemap.xml",
+    "https://vmart.pk/sitemap.xml",
+    "https://vmart.pk/vendors-sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "AULA A700 Wireless Gaming Headset",
+      "11990.00",
+      ""
+     ],
+     [
+      "AULA A600 Gaming Headset",
+      "9790.00",
+      ""
+     ],
+     [
+      "AULA SC380 Pro Gaming Mouse",
+      "6490.00",
+      ""
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://vmart.pk/sitemap_agentic_discovery.xml",
+     "https://vmart.pk/sitemap_products_1.xml?from=9995764629778&to=9996494340370",
+     "https://vmart.pk/sitemap_products_2.xml?from=9996494962962&to=9997016006930",
+     "https://vmart.pk/sitemap_products_3.xml?from=9997016465682&to=9997572473106",
+     "https://vmart.pk/sitemap_products_4.xml?from=9997572899090&to=9998072021266",
+     "https://vmart.pk/sitemap_products_5.xml?from=9998072152338&to=9998264926482",
+     "https://vmart.pk/sitemap_products_6.xml?from=9998265057554&to=9998375485714",
+     "https://vmart.pk/sitemap_products_7.xml?from=9998375616786&to=9998820802834",
+     "https://vmart.pk/sitemap_products_8.xml?from=9998821327122&to=9999646490898",
+     "https://vmart.pk/sitemap_products_9.xml?from=9999646916882&to=10000697393426",
+     "https://vmart.pk/sitemap_products_10.xml?from=10000697884946&to=10001430413586",
+     "https://vmart.pk/sitemap_products_11.xml?from=10001430970642&to=10002326094098"
+    ],
+    "url_count": 3217,
+    "url_sample": [
+     "https://vmart.pk/agents.md",
+     "https://vmart.pk/",
+     "https://vmart.pk/products/logitech-alto-sku000001",
+     "https://vmart.pk/products/logitech-dinovo-cordless-desktop-for-notebooks-pakistan"
+    ]
+   },
+   "page": {
+    "url": "https://vmart.pk/products/viewsonic-22-vx2233wm-extreme-series-sku001762",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 763059,
+    "price": 19115.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "khaadi.com",
+   "robots_try": [
+    [
+     "https://www.khaadi.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.khaadi.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "breakout.com.pk",
+   "robots_try": [
+    [
+     "https://www.breakout.com.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.breakout.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.breakout.com.pk/sitemap.xml",
+    "https://www.breakout.com.pk/sitemap.xml",
+    "https://www.breakout.com.pk/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.breakout.com.pk/sitemap/products/1.xml",
+     "https://www.breakout.com.pk/sitemap/products/2.xml",
+     "https://www.breakout.com.pk/sitemap/products/3.xml",
+     "https://www.breakout.com.pk/sitemap/products/4.xml",
+     "https://www.breakout.com.pk/sitemap/products/5.xml",
+     "https://www.breakout.com.pk/sitemap/products/6.xml",
+     "https://www.breakout.com.pk/sitemap/products/7.xml",
+     "https://www.breakout.com.pk/sitemap/products/8.xml",
+     "https://www.breakout.com.pk/sitemap/products/9.xml",
+     "https://www.breakout.com.pk/sitemap/products/10.xml",
+     "https://www.breakout.com.pk/sitemap/products/11.xml",
+     "https://www.breakout.com.pk/sitemap/products/12.xml"
+    ],
+    "url_count": 1000,
+    "url_sample": [
+     "https://www.breakout.com.pk/products/5bsbg114-blk",
+     "https://www.breakout.com.pk/products/5bsma039-slv",
+     "https://www.breakout.com.pk/products/5bsma040-bro",
+     "https://www.breakout.com.pk/products/5bsma044-slv"
+    ]
+   },
+   "page": {
+    "url": "https://www.breakout.com.pk/products/26wsf007-cml",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 263335,
+    "price": 4999.0,
+    "method": "jsonld"
+   },
+   "verdict": "sitemap+price"
+  },
+  {
+   "domain": "ndure.com",
+   "robots_try": [
+    [
+     "https://www.ndure.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.ndure.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.ndure.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Women's Textured Lace-Up Sneakers",
+      "4999.00",
+      "Womens Footwear"
+     ],
+     [
+      "Women's Textured Lace-Up Sneakers",
+      "4999.00",
+      "Womens Footwear"
+     ],
+     [
+      "Women's Textured Lace-Up Sneakers",
+      "4999.00",
+      "Womens Footwear"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.ndure.com/sitemap_agentic_discovery.xml",
+     "https://www.ndure.com/sitemap_products_1.xml?from=5972095533224&to=8913279484072",
+     "https://www.ndure.com/sitemap_products_2.xml?from=8913279516840&to=9397394309288",
+     "https://www.ndure.com/sitemap_products_3.xml?from=9397394407592&to=15637778038952",
+     "https://www.ndure.com/sitemap_pages_1.xml?from=55250714756&to=162483044520",
+     "https://www.ndure.com/sitemap_collections_1.xml?from=181219459204&to=512706838696",
+     "https://www.ndure.com/sitemap_blogs_1.xml",
+     "https://www.ndure.com/sitemap_articles_1.xml"
+    ],
+    "url_count": 2316,
+    "url_sample": [
+     "https://www.ndure.com/agents.md",
+     "https://www.ndure.com/",
+     "https://www.ndure.com/products/minimal-women-pumps-w-bl-lil-0020-black",
+     "https://www.ndure.com/products/buckled-ladies-mules-nd-cu-0089-tan"
+    ]
+   },
+   "page": {
+    "url": "https://www.ndure.com/products/mens-casual-sneakers-m-sn-bra-0019-coffee",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 489604,
+    "price": 3999.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "bata.com.pk",
+   "robots_try": [
+    [
+     "https://www.bata.com.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.bata.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.bata.com.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Bata - Women",
+      "1399.00",
+      "Bata"
+     ],
+     [
+      "Bata - Women",
+      "1999.00",
+      "Bata"
+     ],
+     [
+      "Bata - Men",
+      "1399.00",
+      "Bata"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.bata.com.pk/sitemap_agentic_discovery.xml",
+     "https://www.bata.com.pk/sitemap_products_1.xml?from=2107945058358&to=8102402850931",
+     "https://www.bata.com.pk/sitemap_products_2.xml?from=8102402949235&to=8408591728755",
+     "https://www.bata.com.pk/sitemap_products_3.xml?from=8408591761523&to=10476629262451",
+     "https://www.bata.com.pk/sitemap_pages_1.xml?from=26783416374&to=125432135795",
+     "https://www.bata.com.pk/sitemap_collections_1.xml?from=87752802358&to=493947191411",
+     "https://www.bata.com.pk/sitemap_blogs_1.xml",
+     "https://www.bata.com.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 2297,
+    "url_sample": [
+     "https://www.bata.com.pk/agents.md",
+     "https://www.bata.com.pk/",
+     "https://www.bata.com.pk/products/661-4060",
+     "https://www.bata.com.pk/products/863-6886"
+    ]
+   },
+   "page": {
+    "url": "https://www.bata.com.pk/products/851-6563",
+    "status": 200,
+    "secs": 0.2,
+    "bytes": 723376,
+    "price": 2799.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "alkaramstudio.com",
+   "robots_try": [
+    [
+     "https://www.alkaramstudio.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.alkaramstudio.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.alkaramstudio.com/sitemap_products_1.xml?from=7322701693108&to=8012886835380",
+    "https://www.alkaramstudio.com/sitemap_pages_1.xml?from=96683524276&to=105312190644",
+    "https://www.alkaramstudio.com/sitemap_collections_1.xml?from=292030152884&to=327510327476",
+    "https://www.alkaramstudio.com/sitemap_blogs_1.xml",
+    "https://www.alkaramstudio.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "UNSTITCHED",
+      "3353.00",
+      "SHIRT, TROUSER & DUPATTA"
+     ],
+     [
+      "UNSTITCHED",
+      "1043.00",
+      "SHIRT"
+     ],
+     [
+      "UNSTITCHED",
+      "1490.00",
+      "SHIRT"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.alkaramstudio.com/sitemap_agentic_discovery.xml",
+     "https://www.alkaramstudio.com/sitemap_products_1.xml?from=7322701693108&to=8040122515636",
+     "https://www.alkaramstudio.com/sitemap_products_2.xml?from=8040122548404&to=15418227949748",
+     "https://www.alkaramstudio.com/sitemap_pages_1.xml?from=96683524276&to=112487760052",
+     "https://www.alkaramstudio.com/sitemap_collections_1.xml?from=292030152884&to=512185270452",
+     "https://www.alkaramstudio.com/sitemap_blogs_1.xml",
+     "https://www.alkaramstudio.com/sitemap_articles_1.xml"
+    ],
+    "url_count": 1849,
+    "url_sample": [
+     "https://www.alkaramstudio.com/",
+     "https://www.alkaramstudio.com/products/dyed-embroidered-kurti-32481",
+     "https://www.alkaramstudio.com/products/cresta-blended-59835",
+     "https://www.alkaramstudio.com/products/2-pc-embroidered-lawn-suit-with-lawn-dupatta-61504"
+    ]
+   },
+   "page": {
+    "url": "https://www.alkaramstudio.com/products/rtw-bootcut-pants-rb25-7-023-a-black-white",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 779293,
+    "price": 1359.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "nishatlinen.com",
+   "robots_try": [
+    [
+     "https://www.nishatlinen.com",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.nishatlinen.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://nishatlinen.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "3 Piece - Embroidered Suit - ST3PE-BOUT26WV2-50",
+      "34990.00",
+      "Boutique"
+     ],
+     [
+      "3 Piece - Embroidered Suit - ST3PE-BOUT26WV2-33",
+      "34990.00",
+      "Boutique"
+     ],
+     [
+      "2 Piece - Embroidered Suit - ST3PE-BOUT26WV2-31",
+      "44990.00",
+      "Boutique"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://nishatlinen.com/sitemap_agentic_discovery.xml",
+     "https://nishatlinen.com/sitemap_products_1.xml?from=7613234413767&to=8688763699399",
+     "https://nishatlinen.com/sitemap_products_2.xml?from=8688763797703&to=8911669002439",
+     "https://nishatlinen.com/sitemap_products_3.xml?from=8911669067975&to=15443291275463",
+     "https://nishatlinen.com/sitemap_products_4.xml?from=15443291472071&to=15543498735815",
+     "https://nishatlinen.com/sitemap_pages_1.xml?from=80115433671&to=126585405639",
+     "https://nishatlinen.com/sitemap_pages_2.xml?from=126585471175&to=166122553543",
+     "https://nishatlinen.com/sitemap_pages_3.xml?from=166122717383&to=169972465863",
+     "https://nishatlinen.com/sitemap_collections_1.xml?from=242256445639&to=517421629639",
+     "https://nishatlinen.com/sitemap_blogs_1.xml",
+     "https://nishatlinen.com/sitemap_articles_1.xml"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://nishatlinen.com/agents.md",
+     "https://nishatlinen.com/",
+     "https://nishatlinen.com/products/luxury-naqsh-box",
+     "https://nishatlinen.com/products/gg-dp-zyg-20801-blue-432720108"
+    ]
+   },
+   "page": {
+    "url": "https://nishatlinen.com/products/roenari-r25ss00164-navy",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 400549,
+    "price": 6490.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "bonanzasatrangi.com",
+   "robots_try": [
+    [
+     "https://www.bonanzasatrangi.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.bonanzasatrangi.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://bonanzasatrangi.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Black Round Neck Cardigan Full Sleeves Sweater (26Z-055-68)",
+      "12590.00",
+      "Women Sweater"
+     ],
+     [
+      "Sand Round Neck Cardigan Full Sleeves Sweater (26Z-056-68)",
+      "12990.00",
+      "Women Sweater"
+     ],
+     [
+      "Imperial - 3 Pc (WU3PPBW26LI9O27)",
+      "5990.00",
+      "Unstitched Basic"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://bonanzasatrangi.com/sitemap_agentic_discovery.xml",
+     "https://bonanzasatrangi.com/sitemap_products_1.xml?from=9895930659000&to=9895969292472",
+     "https://bonanzasatrangi.com/sitemap_products_2.xml?from=9895969325240&to=9896018182328",
+     "https://bonanzasatrangi.com/sitemap_products_3.xml?from=9896018215096&to=9896072085688",
+     "https://bonanzasatrangi.com/sitemap_products_4.xml?from=9896072151224&to=9896123105464",
+     "https://bonanzasatrangi.com/sitemap_products_5.xml?from=9896123171000&to=9918192582840",
+     "https://bonanzasatrangi.com/sitemap_products_6.xml?from=9918192615608&to=10011750498488",
+     "https://bonanzasatrangi.com/sitemap_products_7.xml?from=10011750629560&to=10105775947960",
+     "https://bonanzasatrangi.com/sitemap_products_8.xml?from=10105775980728&to=10158371111096",
+     "https://bonanzasatrangi.com/sitemap_products_9.xml?from=10158371209400&to=10235489222840",
+     "https://bonanzasatrangi.com/sitemap_products_10.xml?from=10235489255608&to=10612239663288",
+     "https://bonanzasatrangi.com/sitemap_products_11.xml?from=10612240842936&to=10780872933560"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://bonanzasatrangi.com/agents.md",
+     "https://bonanzasatrangi.com/",
+     "https://bonanzasatrangi.com/products/aabshaar-3pc-aso233p32",
+     "https://bonanzasatrangi.com/products/aabshaar-uwgmb24-03"
+    ]
+   },
+   "page": {
+    "url": "https://bonanzasatrangi.com/products/d-pink-jacquard-2piece-sas232p32",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 291828,
+    "price": 3888.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "saeedghani.pk",
+   "robots_try": [
+    [
+     "https://www.saeedghani.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.saeedghani.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://saeedghani.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Western Oud",
+      "1892.40",
+      "Perfume & Cologne"
+     ],
+     [
+      "Ivory",
+      "1436.40",
+      "Perfume & Cologne"
+     ],
+     [
+      "Thrive - Mini Scent Tester",
+      "250.00",
+      "Perfume & Cologne"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://saeedghani.pk/sitemap_agentic_discovery.xml",
+     "https://saeedghani.pk/sitemap_products_1.xml?from=5516459933862&to=15490410610866",
+     "https://saeedghani.pk/sitemap_pages_1.xml?from=65547436198&to=93465215154",
+     "https://saeedghani.pk/sitemap_collections_1.xml?from=208040296614&to=370081661106",
+     "https://saeedghani.pk/sitemap_blogs_1.xml",
+     "https://saeedghani.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 587,
+    "url_sample": [
+     "https://saeedghani.pk/agents.md",
+     "https://saeedghani.pk/",
+     "https://saeedghani.pk/products/khas-sandal-ubtan-100gm",
+     "https://saeedghani.pk/products/special-ubtan-powder-whitening-100gm"
+    ]
+   },
+   "page": {
+    "url": "https://saeedghani.pk/products/temptation-inspired-by-ck-one",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 415027,
+    "price": 1272.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "hushpuppies.com.pk",
+   "robots_try": [
+    [
+     "https://www.hushpuppies.com.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.hushpuppies.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.hushpuppies.com.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 248,
+    "allowed": true,
+    "sample": [
+     [
+      "HD-MN-0022-F",
+      "2099.30",
+      "Slides"
+     ],
+     [
+      "Non-Slip Munch Surrey Slippers",
+      "4499.00",
+      "Slipper"
+     ],
+     [
+      "Non-Slip Neem Surrey Slippers",
+      "4499.00",
+      "Slipper"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://www.hushpuppies.com.pk/sitemap_agentic_discovery.xml",
+     "https://www.hushpuppies.com.pk/sitemap_products_1.xml?from=1376495337527&to=8485114839210",
+     "https://www.hushpuppies.com.pk/sitemap_pages_1.xml?from=7597064247&to=112501129386",
+     "https://www.hushpuppies.com.pk/sitemap_collections_1.xml?from=41642295351&to=511736316074",
+     "https://www.hushpuppies.com.pk/sitemap_blogs_1.xml",
+     "https://www.hushpuppies.com.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 608,
+    "url_sample": [
+     "https://www.hushpuppies.com.pk/agents.md",
+     "https://www.hushpuppies.com.pk/",
+     "https://www.hushpuppies.com.pk/products/cultus",
+     "https://www.hushpuppies.com.pk/products/irving-banker"
+    ]
+   },
+   "page": {
+    "url": "https://www.hushpuppies.com.pk/products/zem-dane",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 367681,
+    "price": 14999.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "metro-online.pk",
+   "robots_try": [
+    [
+     "https://www.metro-online.pk",
+     200,
+     0.0
+    ]
+   ],
+   "base": "https://www.metro-online.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.metro-online.pk/sitemap.xml",
+    "https://metro-online.pk/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 2,
+    "children_sample": [],
+    "url_count": 25574,
+    "url_sample": [
+     "https://www.metro-online.pk/nf_shopping/category/Home-Appliances",
+     "https://www.metro-online.pk/nf_shopping/category/Home-Appliances/TVs-and-Entertainment",
+     "https://www.metro-online.pk/nf_shopping/store/Home-Appliances/TVs-and-Entertainment/LED-TVs",
+     "https://www.metro-online.pk/nf_shopping/category/Mobile-and-Tablets"
+    ]
+   },
+   "page": {
+    "url": "https://www.metro-online.pk/brand/organic-shop/all-natural-products/323",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 62220,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "imtiaz.com.pk",
+   "robots_try": [
+    [
+     "https://www.imtiaz.com.pk",
+     200,
+     11.5
+    ]
+   ],
+   "base": "https://www.imtiaz.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://imtiaz.com.pk/sitemap_index.xml"
+   ],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://imtiaz.com.pk/post-sitemap.xml",
+     "https://imtiaz.com.pk/page-sitemap.xml",
+     "https://imtiaz.com.pk/awsm_job_openings-sitemap.xml",
+     "https://imtiaz.com.pk/category-sitemap.xml",
+     "https://imtiaz.com.pk/post_tag-sitemap.xml",
+     "https://imtiaz.com.pk/location-sitemap.xml",
+     "https://imtiaz.com.pk/department-sitemap.xml",
+     "https://imtiaz.com.pk/designation-sitemap.xml",
+     "https://imtiaz.com.pk/experience-sitemap.xml",
+     "https://imtiaz.com.pk/qualification-sitemap.xml"
+    ],
+    "url_count": 177,
+    "url_sample": [
+     "https://imtiaz.com.pk/blogs/",
+     "https://imtiaz.com.pk/2019/01/08/ism-cricket-league-a-corporate-event-by-imtiaz/",
+     "https://imtiaz.com.pk/2019/01/08/solve-your-skin-problems-by-using-papaya/",
+     "https://imtiaz.com.pk/2019/01/08/what-to-expect-from-a-year-end-sale-on-perfumes-at-imtiaz-super-market/"
+    ]
+   },
+   "page": {
+    "url": "https://imtiaz.com.pk/career-opportunities/assistant-manager-food-production-bakery-live-kitchen/",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 152917,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "springs.com.pk",
+   "robots_try": [
+    [
+     "https://www.springs.com.pk",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.springs.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://springs.com.pk/sitemap-products.xml",
+     "https://springs.com.pk/sitemap-products-2.xml",
+     "https://springs.com.pk/sitemap-collections.xml",
+     "https://springs.com.pk/sitemap-blogs.xml",
+     "https://springs.com.pk/sitemap-pages.xml"
+    ],
+    "url_count": 27271,
+    "url_sample": [
+     "https://springs.com.pk/products/surf-excel-with-fabric-care-pearls-washing-powder-500g",
+     "https://springs.com.pk/products/youngs-real-mayonnaise-450ml",
+     "https://springs.com.pk/products/alpina-food-processor-sf-4002",
+     "https://springs.com.pk/products/alpina-vaccum-cleaner-sf-20"
+    ]
+   },
+   "page": {
+    "url": "https://springs.com.pk/products/butterfly-ultra-large-8s",
+    "status": 200,
+    "secs": 0.7,
+    "bytes": 139657,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "xcessorieshub.pk",
+   "robots_try": [
+    [
+     "https://www.xcessorieshub.pk",
+     "URLError",
+     1.7
+    ],
+    [
+     "https://xcessorieshub.pk",
+     "URLError",
+     1.4
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "hafeezcenter.pk",
+   "robots_try": [
+    [
+     "https://www.hafeezcenter.pk",
+     "URLError",
+     0.1
+    ],
+    [
+     "https://hafeezcenter.pk",
+     "URLError",
+     0.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "rbtechngames.com",
+   "robots_try": [
+    [
+     "https://www.rbtechngames.com",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.rbtechngames.com",
+   "robots_allows_root": true,
+   "crawl_delay": 10.0,
+   "robots_sitemaps": [
+    "https://rbtechngames.com/sitemap_index.xml"
+   ],
+   "woo": {
+    "count": 5,
+    "allowed": true,
+    "sample": [
+     [
+      "MSI Thin 15 B12V (B12VE-2023US), Intel Core i7 12th Gen, 16GB RAM, 512GB SSD, RTX 4050, 15.6&#8243; FHD 144Hz IPS Display, Cosmos Gray &#8211; USED",
+      "242999"
+     ],
+     [
+      "Dell Alienware 16 Aurora (AC16250), Intel Core 7 240H, 16GB RAM, 1TB SSD, RTX 5050, 16&#8243; QHD+ 120Hz IPS Display, Interstellar Indigo &#8211; USED",
+      "349999"
+     ],
+     [
+      "Lenovo LOQ 16 (16AHP8), AMD Ryzen 7, 16GB RAM, 1TB SSD, RTX 4060, 16&#8243; FHD+ 144Hz IPS Display, Luna Grey &#8211; USED",
+      "316999"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://rbtechngames.com/post-sitemap.xml",
+     "https://rbtechngames.com/page-sitemap.xml",
+     "https://rbtechngames.com/product-sitemap.xml",
+     "https://rbtechngames.com/product-sitemap2.xml",
+     "https://rbtechngames.com/product-sitemap3.xml",
+     "https://rbtechngames.com/product-sitemap4.xml",
+     "https://rbtechngames.com/product-sitemap5.xml",
+     "https://rbtechngames.com/product-sitemap6.xml",
+     "https://rbtechngames.com/category-sitemap.xml",
+     "https://rbtechngames.com/product_cat-sitemap.xml"
+    ],
+    "url_count": 2065,
+    "url_sample": [
+     "https://rbtechngames.com/article/how-graphic-cards-are-shaping-pakistans-digital-design-studios-game-studios-and-gaming-industry/",
+     "https://rbtechngames.com/article/high-performance-graphic-cards-in-pakistan/",
+     "https://rbtechngames.com/article/evolution-of-graphic-card-technology-and-its-impact-on-pakistani-market/",
+     "https://rbtechngames.com/article/adaptive-sync-technologies-and-whats-best-for-you/"
+    ]
+   },
+   "page": {
+    "url": "https://rbtechngames.com/shop-2/laptops/gaming-laptops/lenovo-legion-5i-gen-10-2025-15irx10-intel-core-i7-14th-16gb-ram-1tb-ssd-rtx-5060-15-1-qhd-165hz-oled-display-eclipse-black-used/",
+    "status": 200,
+    "secs": 0.9,
+    "bytes": 318855,
+    "price": 399999.0,
+    "method": "jsonld"
+   },
+   "verdict": "woo"
+  },
+  {
+   "domain": "interwood.pk",
+   "robots_try": [
+    [
+     "https://www.interwood.pk",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.interwood.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://interwood.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Alpen Sofa",
+      "90900.00",
+      ""
+     ],
+     [
+      "Alpen Bedside Table 2.0",
+      "93600.00",
+      ""
+     ],
+     [
+      "Alpen Dresser 2.0",
+      "147600.01",
+      ""
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://interwood.pk/sitemap_agentic_discovery.xml",
+     "https://interwood.pk/sitemap_products_1.xml?from=8394629284135&to=10605911441703",
+     "https://interwood.pk/sitemap_pages_1.xml?from=119979704615&to=162679554343",
+     "https://interwood.pk/sitemap_collections_1.xml?from=449945960743&to=528179691815",
+     "https://interwood.pk/sitemap_blogs_1.xml",
+     "https://interwood.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 981,
+    "url_sample": [
+     "https://interwood.pk/agents.md",
+     "https://interwood.pk/",
+     "https://interwood.pk/products/sofa-recliner-power-brown-1",
+     "https://interwood.pk/products/aston-2-0-manager-desk-with-side-rack-left"
+    ]
+   },
+   "page": {
+    "url": "https://interwood.pk/products/sienna-bedside-table",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 395007,
+    "price": 63200.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "habitt.com",
+   "robots_try": [
+    [
+     "https://www.habitt.com",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.habitt.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://habitt.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Assorted Sank Magic Book | Creative Activity Book",
+      "549.00",
+      "Kids"
+     ],
+     [
+      "6Pcs Tumbler Set DM313",
+      "1946.50",
+      "Serving"
+     ],
+     [
+      "Bamboo Runners (14x45) - Assorted",
+      "5490.00",
+      "Serving"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://habitt.com/sitemap_agentic_discovery.xml",
+     "https://habitt.com/sitemap_products_1.xml?from=5460010696865&to=8881941020890",
+     "https://habitt.com/sitemap_products_2.xml?from=8881942724826&to=9095831388378",
+     "https://habitt.com/sitemap_products_3.xml?from=9095831421146&to=9238629449946",
+     "https://habitt.com/sitemap_products_4.xml?from=9238633545946&to=9458194350298",
+     "https://habitt.com/sitemap_products_5.xml?from=9458194579674&to=15384614961370",
+     "https://habitt.com/sitemap_products_6.xml?from=15384616370394&to=15427569909978",
+     "https://habitt.com/sitemap_pages_1.xml?from=63306399905&to=166114459866",
+     "https://habitt.com/sitemap_collections_1.xml?from=212362887329&to=513246888154",
+     "https://habitt.com/sitemap_blogs_1.xml",
+     "https://habitt.com/sitemap_articles_1.xml"
+    ],
+    "url_count": 2994,
+    "url_sample": [
+     "https://habitt.com/agents.md",
+     "https://habitt.com/",
+     "https://habitt.com/products/double-comfortor-filling-hp",
+     "https://habitt.com/products/oscar-coffee-table-4031-1003"
+    ]
+   },
+   "page": {
+    "url": "https://habitt.com/products/250ml-straw-glass-clear-textured-borosilicate-with-handle-lid-reusable-straw",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 891683,
+    "price": 949.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "elo.pk",
+   "robots_try": [
+    [
+     "https://www.elo.pk",
+     "URLError",
+     0.1
+    ],
+    [
+     "https://elo.pk",
+     "URLError",
+     0.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "jdot.com",
+   "robots_try": [
+    [
+     "https://www.jdot.com",
+     "URLError",
+     15.1
+    ],
+    [
+     "https://jdot.com",
+     "URLError",
+     15.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "generation.com.pk",
+   "robots_try": [
+    [
+     "https://www.generation.com.pk",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.generation.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://generation.com.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Embroidered Heritage Suit",
+      "11998.00",
+      "Drawn in Thread"
+     ],
+     [
+      "Amber Muse Set",
+      "13998.00",
+      "Stitchery"
+     ],
+     [
+      "Embroidered Affair Set",
+      "15500.00",
+      "Stitchery"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://generation.com.pk/sitemap_agentic_discovery.xml",
+     "https://generation.com.pk/sitemap_products_1.xml?from=7896191140065&to=8295395590369",
+     "https://generation.com.pk/sitemap_products_2.xml?from=8295395655905&to=8508727361761",
+     "https://generation.com.pk/sitemap_products_3.xml?from=8508727427297&to=8753835409633",
+     "https://generation.com.pk/sitemap_products_4.xml?from=8753835442401&to=8880308289761",
+     "https://generation.com.pk/sitemap_products_5.xml?from=8880308355297&to=9071838298337",
+     "https://generation.com.pk/sitemap_products_6.xml?from=9071838363873&to=9393224974561",
+     "https://generation.com.pk/sitemap_products_7.xml?from=9393225138401&to=9550088863969",
+     "https://generation.com.pk/sitemap_products_8.xml?from=9550090993889&to=10521758793953",
+     "https://generation.com.pk/sitemap_pages_1.xml?from=99021521121&to=168347730145",
+     "https://generation.com.pk/sitemap_collections_1.xml?from=406518366433&to=506690339041",
+     "https://generation.com.pk/sitemap_blogs_1.xml"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://generation.com.pk/agents.md",
+     "https://generation.com.pk/",
+     "https://generation.com.pk/products/s22s1155-orange",
+     "https://generation.com.pk/products/s22s1155-yellow"
+    ]
+   },
+   "page": {
+    "url": "https://generation.com.pk/products/s24b4327-black",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 301758,
+    "price": 1849.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "beechtree.pk",
+   "robots_try": [
+    [
+     "https://www.beechtree.pk",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.beechtree.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://beechtree.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "2 PIECE SOLID YARN DYED SUIT (PRET)",
+      "7490.00",
+      "PRET"
+     ],
+     [
+      "2 PIECE EMBROIDERED SLUB KHADDAR SUIT (PRET)",
+      "7693.00",
+      "PRET"
+     ],
+     [
+      "2 PIECE EMBROIDERED SLUB KHADDAR SUIT (PRET)",
+      "5803.00",
+      "PRET"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://beechtree.pk/sitemap_agentic_discovery.xml",
+     "https://beechtree.pk/sitemap_products_1.xml?from=6616376344736&to=15913619226784",
+     "https://beechtree.pk/sitemap_products_2.xml?from=15913619259552&to=16017955291296",
+     "https://beechtree.pk/sitemap_pages_1.xml?from=67645505696&to=713894068384",
+     "https://beechtree.pk/sitemap_collections_1.xml?from=261654020256&to=339592773792",
+     "https://beechtree.pk/sitemap_collections_2.xml?from=339592806560&to=694780854432",
+     "https://beechtree.pk/sitemap_blogs_1.xml",
+     "https://beechtree.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 1648,
+    "url_sample": [
+     "https://beechtree.pk/agents.md",
+     "https://beechtree.pk/",
+     "https://beechtree.pk/products/btnb-cherish-mix",
+     "https://beechtree.pk/products/btnb-embrace-mix"
+    ]
+   },
+   "page": {
+    "url": "https://beechtree.pk/products/bt12603un004741-blue",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 392736,
+    "price": 2995.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "almirah.com.pk",
+   "robots_try": [
+    [
+     "https://www.almirah.com.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.almirah.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://almirah.com.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Beige Khussa - AL-KH-170",
+      "9400.00",
+      "Khussa"
+     ],
+     [
+      "Grey Khussa - AL-KH-169",
+      "9400.00",
+      "Khussa"
+     ],
+     [
+      "Ash Grey Khussa - AL-KH-168",
+      "9400.00",
+      "Khussa"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://almirah.com.pk/sitemap_agentic_discovery.xml",
+     "https://almirah.com.pk/sitemap_products_1.xml?from=4444458942536&to=4444534079560",
+     "https://almirah.com.pk/sitemap_products_2.xml?from=4444534145096&to=6004428636309",
+     "https://almirah.com.pk/sitemap_products_3.xml?from=6004428734613&to=6921910288533",
+     "https://almirah.com.pk/sitemap_products_4.xml?from=6921910321301&to=7417044041877",
+     "https://almirah.com.pk/sitemap_products_5.xml?from=7417044074645&to=7791395995797",
+     "https://almirah.com.pk/sitemap_products_6.xml?from=7791396028565&to=8016528965781",
+     "https://almirah.com.pk/sitemap_products_7.xml?from=8016528998549&to=8411737718933",
+     "https://almirah.com.pk/sitemap_products_8.xml?from=8411737751701&to=8715598397589",
+     "https://almirah.com.pk/sitemap_products_9.xml?from=8715598430357&to=8924185886869",
+     "https://almirah.com.pk/sitemap_products_10.xml?from=8924185952405&to=9122132721813",
+     "https://almirah.com.pk/sitemap_products_11.xml?from=9122132754581&to=15566522581141"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://almirah.com.pk/agents.md",
+     "https://almirah.com.pk/",
+     "https://almirah.com.pk/products/black-jacquard-3-piece-stitched-alp-436",
+     "https://almirah.com.pk/products/off-white-jacquard-3-piece-stitched-alp-433"
+    ]
+   },
+   "page": {
+    "url": "https://almirah.com.pk/products/alp-2ps-600-fb-600a",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 1416325,
+    "price": 2960.0,
+    "method": "meta"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "dermapk.com",
+   "robots_try": [
+    [
+     "https://www.dermapk.com",
+     "URLError",
+     0.0
+    ],
+    [
+     "https://dermapk.com",
+     "URLError",
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "trendify.pk",
+   "robots_try": [
+    [
+     "https://www.trendify.pk",
+     200,
+     0.5
+    ]
+   ],
+   "base": "https://www.trendify.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://trendify.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Karaja Professional Makeup Brush Kit with Black Pouch",
+      "2450.00",
+      "Makeup Brushes"
+     ],
+     [
+      "Max Factor Makeup Brush Set 16 Pieces with Leather Pouch",
+      "2450.00",
+      "Makeup Brushes"
+     ],
+     [
+      "Eyelash Curler - 5 Seconds Curl",
+      "350.00",
+      "Beauty Tools"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://trendify.pk/sitemap_agentic_discovery.xml",
+     "https://trendify.pk/sitemap_products_1.xml?from=6915728769129&to=7502757920873",
+     "https://trendify.pk/sitemap_products_2.xml?from=7511740317801&to=15517659693161",
+     "https://trendify.pk/sitemap_pages_1.xml?from=91658780777&to=97538343017",
+     "https://trendify.pk/sitemap_collections_1.xml?from=268304089193&to=489926623337",
+     "https://trendify.pk/sitemap_blogs_1.xml",
+     "https://trendify.pk/sitemap_articles_1.xml"
+    ],
+    "url_count": 1231,
+    "url_sample": [
+     "https://trendify.pk/agents.md",
+     "https://trendify.pk/",
+     "https://trendify.pk/products/cerave-foaming-cleanser-normal-to-oily-skin-236ml",
+     "https://trendify.pk/products/cerave-hydrating-hyaluronic-acid-serum-30ml"
+    ]
+   },
+   "page": {
+    "url": "https://trendify.pk/products/real-techniques-everyday-essentials-makeup-brush-set-with-bonus-miracle-complexion-sponge",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 360746,
+    "price": 3099.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "laam.pk",
+   "robots_try": [
+    [
+     "https://www.laam.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.laam.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://laam.com/sitemap.xml",
+    "https://laam.com/sitemap.xml",
+    "https://laam.com/sitemap.xml",
+    "https://laam.com/sitemap.xml",
+    "https://laam.com/sitemap.xml",
+    "https://laam.com/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://laam.com/sitemaps/products-boy-clothing-1.xml",
+     "https://laam.com/sitemaps/products-girl-clothing-1.xml",
+     "https://laam.com/sitemaps/products-men-clothing-1.xml",
+     "https://laam.com/sitemaps/products-other-1.xml",
+     "https://laam.com/sitemaps/products-women-accessories-1.xml",
+     "https://laam.com/sitemaps/products-women-accessories-2.xml",
+     "https://laam.com/sitemaps/products-women-clothing-1.xml",
+     "https://laam.com/sitemaps/products-women-clothing-2.xml",
+     "https://laam.com/sitemaps/products-women-clothing-3.xml",
+     "https://laam.com/sitemaps/products-women-clothing-4.xml",
+     "https://laam.com/sitemaps/products-women-footwear-1.xml",
+     "https://laam.com/drops-sitemap.xml"
+    ],
+    "url_count": 47536,
+    "url_sample": [
+     "https://laam.com/products/ma070",
+     "https://laam.com/products/ma080",
+     "https://laam.com/products/ma090",
+     "https://laam.com/products/ma0012-2"
+    ]
+   },
+   "page": {
+    "url": "https://laam.com/products/men-soft-cotton-graphic-purple-t-shirt-002411",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 353932,
+    "price": null,
+    "method": null,
+    "price_hints": [
+     "e-t-shirt-002411\",\"priceCurrency\":\"USD\",\"price\":2.52,\"itemCondition\":\"https://schema.org/NewCondition\",\"ava",
+     "9,\"total_virtual_inventory_quantity\":39,\"price\":695,\"compare_at_price\":696,\"variants\":723,\"options\":756,\"me",
+     "\"display_variant_id\":693,\"currency\":694,\"price\":695,\"compare_at_price\":696,\"display_price\":697,\"display_com",
+     "[724,736,741,746,751],{\"shopify_id\":693,\"price\":725,\"compare_at_price\":726,\"inventory_quantity\":39,\"stock_s",
+     "7,\"2026-12-16T10:04:27\",{\"currency\":694,\"price\":695,\"compare_at_price\":696,\"display_price\":697,\"display_com",
+     "age\":699,\"on_sale\":6},{\"shopify_id\":737,\"price\":725,\"compare_at_price\":726,\"inventory_quantity\":39,\"stock_s"
+    ]
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "mobilezmarket.com",
+   "robots_try": [
+    [
+     "https://www.mobilezmarket.com",
+     200,
+     0.4
+    ]
+   ],
+   "base": "https://www.mobilezmarket.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.mobilezmarket.com/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "shopon.pk",
+   "robots_try": [
+    [
+     "https://www.shopon.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.shopon.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "qmart.pk",
+   "robots_try": [
+    [
+     "https://www.qmart.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.qmart.pk",
+   "robots_allows_root": true,
+   "crawl_delay": 5.0,
+   "robots_sitemaps": [],
+   "woo": {
+    "count": 5,
+    "allowed": true,
+    "sample": [
+     [
+      "Xiaomi Redmi Pad 2 Wi-Fi (8GB + 256GB) with Official Cover",
+      "74999"
+     ],
+     [
+      "Apple iPad Pro 11&#8243; 512GB M5 Chip Wi-Fi (2025)",
+      "389999"
+     ],
+     [
+      "Apple iPad Mini 8 256GB Wi-Fi (2026)",
+      "0"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://qmart.pk/page-sitemap.xml",
+     "https://qmart.pk/product-sitemap.xml",
+     "https://qmart.pk/order_status-sitemap.xml",
+     "https://qmart.pk/product_cat-sitemap.xml",
+     "https://qmart.pk/product_tag-sitemap.xml",
+     "https://qmart.pk/product_shipping_class-sitemap.xml"
+    ],
+    "url_count": 787,
+    "url_sample": [
+     "https://qmart.pk/",
+     "https://qmart.pk/track-your-order/",
+     "https://qmart.pk/faq/",
+     "https://qmart.pk/contact-v2/"
+    ]
+   },
+   "page": {
+    "url": "https://qmart.pk/xiaomi-pad-8-wi-fi-8gb-256gb-price-in-pakistan/",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 254435,
+    "price": 134490.0,
+    "method": "jsonld"
+   },
+   "verdict": "woo"
+  },
+  {
+   "domain": "greenvalley.pk",
+   "robots_try": [
+    [
+     "https://www.greenvalley.pk",
+     200,
+     0.6
+    ]
+   ],
+   "base": "https://www.greenvalley.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://greenvalley.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "SaSSO Olive Oil 1L",
+      "6899.00",
+      ""
+     ],
+     [
+      "Rabbit 1Kg",
+      "2849.00",
+      ""
+     ],
+     [
+      "Duck 1Kg",
+      "3199.00",
+      ""
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://greenvalley.pk/sitemap_agentic_discovery.xml",
+     "https://greenvalley.pk/sitemap_products_1.xml?from=9483423187226&to=9501658284314",
+     "https://greenvalley.pk/sitemap_products_2.xml?from=9501658480922&to=9505305297178",
+     "https://greenvalley.pk/sitemap_products_3.xml?from=9505305329946&to=9506544877850",
+     "https://greenvalley.pk/sitemap_products_4.xml?from=9506544910618&to=9509342937370",
+     "https://greenvalley.pk/sitemap_products_5.xml?from=9509343035674&to=9511241449754",
+     "https://greenvalley.pk/sitemap_products_6.xml?from=9511241515290&to=9604032594202",
+     "https://greenvalley.pk/sitemap_products_7.xml?from=9604032692506&to=9679605530906",
+     "https://greenvalley.pk/sitemap_products_8.xml?from=9679605563674&to=9768755101978",
+     "https://greenvalley.pk/sitemap_products_9.xml?from=9768755167514&to=10376600289562",
+     "https://greenvalley.pk/sitemap_products_10.xml?from=10376615657754&to=10625459880218",
+     "https://greenvalley.pk/sitemap_pages_1.xml?from=135940866330&to=148284539162"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://greenvalley.pk/agents.md",
+     "https://greenvalley.pk/",
+     "https://greenvalley.pk/products/adams-500gm-desi-ghee",
+     "https://greenvalley.pk/products/adams-desi-ghee-1kg-tin"
+    ]
+   },
+   "page": {
+    "url": "https://greenvalley.pk/products/bellapierre-mineral-eye-shad-sunset",
+    "status": 200,
+    "secs": 0.2,
+    "bytes": 467994,
+    "price": 999.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "pakistanstationery.com",
+   "robots_try": [
+    [
+     "https://www.pakistanstationery.com",
+     "URLError",
+     0.0
+    ],
+    [
+     "https://pakistanstationery.com",
+     "URLError",
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "readings.com.pk",
+   "robots_try": [
+    [
+     "https://www.readings.com.pk",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.readings.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "libertybooks.com",
+   "robots_try": [
+    [
+     "https://www.libertybooks.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.libertybooks.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://libertybooks.com/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "The Aromatherapy Bible:",
+      "200.00",
+      ""
+     ],
+     [
+      "Sophisticated Elegance",
+      "32495.00",
+      ""
+     ],
+     [
+      "Contemporary Living in the Middle East",
+      "32495.00",
+      ""
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://libertybooks.com/sitemap_agentic_discovery.xml",
+     "https://libertybooks.com/sitemap_products_1.xml?from=8887686430780&to=8887737024572",
+     "https://libertybooks.com/sitemap_products_2.xml?from=8887737090108&to=8887798923324",
+     "https://libertybooks.com/sitemap_products_3.xml?from=8887799021628&to=8887871045692",
+     "https://libertybooks.com/sitemap_products_4.xml?from=8887871111228&to=8887939498044",
+     "https://libertybooks.com/sitemap_products_5.xml?from=8887939563580&to=8888126144572",
+     "https://libertybooks.com/sitemap_products_6.xml?from=8888126177340&to=8888174411836",
+     "https://libertybooks.com/sitemap_products_7.xml?from=8888174477372&to=8888264359996",
+     "https://libertybooks.com/sitemap_products_8.xml?from=8888264392764&to=8888330649660",
+     "https://libertybooks.com/sitemap_products_9.xml?from=8888330747964&to=8888408309820",
+     "https://libertybooks.com/sitemap_products_10.xml?from=8888408342588&to=8888486199356",
+     "https://libertybooks.com/sitemap_products_11.xml?from=8888486297660&to=8888567201852"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://libertybooks.com/agents.md",
+     "https://libertybooks.com/",
+     "https://libertybooks.com/products/boho-style-decorating-with-vintage-finds-from-brocante-to-bazaar",
+     "https://libertybooks.com/products/a-pop-of-colour-inspiring-ideas-to-bring-color-into-your-home"
+    ]
+   },
+   "page": {
+    "url": "https://libertybooks.com/products/dinosaurs-lets-draw-9781914598982",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 813543,
+    "price": 2065.5,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "babyplanet.pk",
+   "robots_try": [
+    [
+     "https://www.babyplanet.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.babyplanet.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://babyplanet.pk/sitemap.xml"
+   ],
+   "shopify": {
+    "count_page1": 250,
+    "allowed": true,
+    "sample": [
+     [
+      "Baby Nasal Aspirator Blue - Sunshine",
+      "195.00",
+      "Medical Care"
+     ],
+     [
+      "4 Pcs Milk Powder Container Light House Sea Green - Sunshine",
+      "895.00",
+      "Milk Containers"
+     ],
+     [
+      "Baby Fleece Pajama Set Car Grey - Sunshine",
+      "1995.00",
+      "Pajama Sets"
+     ]
+    ]
+   },
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://babyplanet.pk/sitemap_agentic_discovery.xml",
+     "https://babyplanet.pk/sitemap_products_1.xml?from=8310152102170&to=9516888654106",
+     "https://babyplanet.pk/sitemap_products_2.xml?from=9516888752410&to=9995142889754",
+     "https://babyplanet.pk/sitemap_products_3.xml?from=9995143414042&to=10100006781210",
+     "https://babyplanet.pk/sitemap_products_4.xml?from=10100006879514&to=10236117483802",
+     "https://babyplanet.pk/sitemap_products_5.xml?from=10236117647642&to=10461652910362",
+     "https://babyplanet.pk/sitemap_products_6.xml?from=10461652943130&to=10625409188122",
+     "https://babyplanet.pk/sitemap_products_7.xml?from=10625409417498&to=10665674211610",
+     "https://babyplanet.pk/sitemap_pages_1.xml?from=118328590618&to=165097767194",
+     "https://babyplanet.pk/sitemap_pages_2.xml?from=165097799962&to=166219546906",
+     "https://babyplanet.pk/sitemap_collections_1.xml?from=447310102810&to=530581586202",
+     "https://babyplanet.pk/sitemap_blogs_1.xml"
+    ],
+    "url_count": 3002,
+    "url_sample": [
+     "https://babyplanet.pk/agents.md",
+     "https://babyplanet.pk/",
+     "https://babyplanet.pk/products/ingenuity-dreamcomfort-inlighten-cradling-swing-rocker-townsend-msi1034",
+     "https://babyplanet.pk/products/tinnies-baby-adjustable-high-chair-grey-striper-bg-89gs"
+    ]
+   },
+   "page": {
+    "url": "https://babyplanet.pk/products/kids-rib-innerwear-light-beige-sunshine-b187001080050700",
+    "status": 200,
+    "secs": 0.5,
+    "bytes": 350340,
+    "price": 810.0,
+    "method": "jsonld"
+   },
+   "verdict": "shopify"
+  },
+  {
+   "domain": "toystore.pk",
+   "robots_try": [
+    [
+     "https://www.toystore.pk",
+     "URLError",
+     0.3
+    ],
+    [
+     "https://toystore.pk",
+     500,
+     0.3
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "hamdard.com.pk",
+   "robots_try": [
+    [
+     "https://www.hamdard.com.pk",
+     200,
+     1.0
+    ]
+   ],
+   "base": "https://www.hamdard.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "dvago.pk",
+   "robots_try": [
+    [
+     "https://www.dvago.pk",
+     200,
+     0.8
+    ]
+   ],
+   "base": "https://www.dvago.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://dvago.pk/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 4,
+    "children_sample": [
+     "https://www.dvago.pk/sitemap-pages.xml",
+     "https://www.dvago.pk/product-sitemap.xml",
+     "https://www.dvago.pk/product-sitemap-2.xml"
+    ],
+    "url_count": 25946,
+    "url_sample": [
+     "https://www.dvago.pk/",
+     "https://www.dvago.pk/brands",
+     "https://www.dvago.pk/blogs",
+     "https://www.dvago.pk/atozmedicine/A"
+    ]
+   },
+   "page": {
+    "url": "https://www.dvago.pk/p/mitaz-injection-500-mg-1-vial",
+    "status": 200,
+    "secs": 2.4,
+    "bytes": 156917,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "sehat.com.pk",
+   "robots_try": [
+    [
+     "https://www.sehat.com.pk",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.sehat.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "emart.pk",
+   "robots_try": [
+    [
+     "https://www.emart.pk",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.emart.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "orient.com.pk",
+   "robots_try": [
+    [
+     "https://www.orient.com.pk",
+     200,
+     0.5
+    ]
+   ],
+   "base": "https://www.orient.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.orient.com.pk/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 273,
+    "url_sample": [
+     "https://www.orient.com.pk/about.html",
+     "https://www.orient.com.pk/ac-aux-atlas.html",
+     "https://www.orient.com.pk/ac-aux-floor-standing.html",
+     "https://www.orient.com.pk/ac-aux-vector.html"
+    ]
+   },
+   "page": {
+    "url": "https://www.orient.com.pk/products/marvel-gd-260-ltr-blaze-red.html",
+    "status": 200,
+    "secs": 0.4,
+    "bytes": 214694,
+    "price": 81800.0,
+    "method": "text"
+   },
+   "verdict": "sitemap+price"
+  },
+  {
+   "domain": "haier.com.pk",
+   "robots_try": [
+    [
+     "https://www.haier.com.pk",
+     "URLError",
+     5.6
+    ],
+    [
+     "https://haier.com.pk",
+     "URLError",
+     3.2
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "pel.com.pk",
+   "robots_try": [
+    [
+     "https://www.pel.com.pk",
+     200,
+     2.3
+    ]
+   ],
+   "base": "https://www.pel.com.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://pel.com.pk/sitemap_index.xml"
+   ],
+   "sitemap": {
+    "files_read": 2,
+    "children_sample": [
+     "https://pel.com.pk/page-sitemap.xml"
+    ],
+    "url_count": 99,
+    "url_sample": [
+     "https://pel.com.pk/",
+     "https://pel.com.pk/home/",
+     "https://pel.com.pk/company-profile/",
+     "https://pel.com.pk/statement-of-ethics/"
+    ]
+   },
+   "page": {
+    "url": "https://pel.com.pk/testing/",
+    "status": 200,
+    "secs": 1.4,
+    "bytes": 103567,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "kenwood.com.pk",
+   "robots_try": [
+    [
+     "https://www.kenwood.com.pk",
+     "URLError",
+     0.1
+    ],
+    [
+     "https://kenwood.com.pk",
+     "URLError",
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "anexpakistan.com",
+   "robots_try": [
+    [
+     "https://www.anexpakistan.com",
+     "URLError",
+     0.0
+    ],
+    [
+     "https://anexpakistan.com",
+     "URLError",
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "westpointpakistan.com",
+   "robots_try": [
+    [
+     "https://www.westpointpakistan.com",
+     "URLError",
+     0.1
+    ],
+    [
+     "https://westpointpakistan.com",
+     "URLError",
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  }
+ ],
+ "international": [
+  {
+   "domain": "ubuy.com.pk",
+   "robots_try": [
+    [
+     "https://www.ubuy.com.pk",
+     403,
+     0.1
+    ],
+    [
+     "https://ubuy.com.pk",
+     403,
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "desertcart.pk",
+   "robots_try": [
+    [
+     "https://www.desertcart.pk",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.desertcart.pk",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://pakistan.desertcart.com/sitemaps/pk/sitemap-index.xml.gz"
+   ],
+   "sitemap": {
+    "files_read": 5,
+    "children_sample": [
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923164875-923214874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923214875-923264874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923264875-923274247.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923064875-923114874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923114875-923164874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922864875-922914874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922964875-923014874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-923014875-923064874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922914875-922964874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922817433-922864874.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922767433-922817432.xml.gz",
+     "https://pakistan.desertcart.com/sitemaps/pk/sitemap-products-922467433-922517432.xml.gz"
+    ],
+    "url_count": 158338,
+    "url_sample": [
+     "https://pakistan.desertcart.com/products/923164875-mandate-oversized-csf-mens-short-sleeve-t-shirt",
+     "https://pakistan.desertcart.com/products/923164876-post-oversized-csf-mens-short-sleeve-t-shirt",
+     "https://pakistan.desertcart.com/products/923164877-singular-csf-mens-short-sleeve-t-shirt",
+     "https://pakistan.desertcart.com/products/923164878-combo-back-csf-mens-short-sleeve-t-shirt"
+    ]
+   },
+   "page": {
+    "url": "https://pakistan.desertcart.com/products/923244503-sharequeen-xy2502-%E3%83%8E%E3%83%BC%E3%83%AF%E3%82%A4%E3%83%A4%E3%83%BC%E3%82%B7%E3%83%BC%E3%83%A0%E3%83%AC%E3%82%B9%E4%B8%80%E4%BD%93%E5%9E%8B%E3%82%B7%E3%83%A7%E3%83%AB%E3%83%80%E3%83%BC%E3%83%91%E3%83%83%E3%83%89%E4%BB%98%E3%81%8D%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC-%E5%AE%8C%E7%92%A7%E3%81%AA%E7%9B%B4%E8%A7%92%E8%82%A9%E3%82%92%E5%89%B5%E9%80%A0-%E8%84%87%E8%82%89%E5%8F%8E%E7%B4%8D-%E3%81%9A%E3%82%8C%E9%98%B2%E6%AD%A2%E3%82%AD%E3%83%A3%E3%83%9F%E3%82%BD%E3%83%BC%E3%83%AB%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC",
+    "status": 403,
+    "secs": 0.0,
+    "bytes": 0
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "aliexpress.com",
+   "robots_try": [
+    [
+     "https://www.aliexpress.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.aliexpress.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-sitemap-index.xml",
+    "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P1-sitemap-index.xml",
+    "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-commercial-local-sitemap-index.xml",
+    "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-informational-localsitemap-index.xml",
+    "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-w-brand-local-sitemap-index.xml",
+    "https://www.aliexpress.com/sitemap/en-https-wholesale-2025-p-transactional-local-sitemap-index.xml"
+   ],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-0.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-1.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-2.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-3.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-4.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-5.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-6.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-7.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-8.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-9.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-10.xml.gz",
+     "https://www.aliexpress.com/sitemap/en-https-item-item-2026-P0-11.xml.gz"
+    ],
+    "url_count": 127999,
+    "url_sample": [
+     "https://www.aliexpress.com/item/10000000194125.html",
+     "https://www.aliexpress.com/item/10000000214274.html",
+     "https://www.aliexpress.com/item/10000000217232.html",
+     "https://www.aliexpress.com/item/10000000217238.html"
+    ]
+   },
+   "page": {
+    "url": "https://www.aliexpress.com/item/1005001657671365.html",
+    "status": 302,
+    "secs": 2.9,
+    "bytes": 0
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "amazon.com",
+   "robots_try": [
+    [
+     "https://www.amazon.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.amazon.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "amazon.ae",
+   "robots_try": [
+    [
+     "https://www.amazon.ae",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.amazon.ae",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "ebay.com",
+   "robots_try": [
+    [
+     "https://www.ebay.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.ebay.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.ebay.com/lst/AUCTION-0-index.xml",
+    "https://www.ebay.com/lst/BROWSE-0-index.xml",
+    "https://www.ebay.com/lst/KWSRP-0-index.xml",
+    "https://www.ebay.com/lst/NGS-0-index.xml",
+    "https://www.ebay.com/lst/PRP-0-index.xml",
+    "https://www.ebay.com/lst/VIDEO-0-index.xml"
+   ],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.ebay.com/lst/AUCTION-0_1.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_10.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_11.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_12.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_13.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_14.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_15.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_16.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_17.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_18.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_19.xml.gz",
+     "https://www.ebay.com/lst/AUCTION-0_2.xml.gz"
+    ],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "noon.com",
+   "robots_try": [
+    [
+     "https://www.noon.com",
+     "TimeoutError",
+     15.1
+    ],
+    [
+     "https://noon.com",
+     "TimeoutError",
+     15.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "newegg.com",
+   "robots_try": [
+    [
+     "https://www.newegg.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.newegg.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA.xml",
+    "https://www.newegg.com/xmlsitemap/2019_Updated_Confidential_siteindex_USA_Seller.xml",
+    "https://www.newegg.com/xmlsitemap/ProductListKeywords_USA.xml",
+    "https://www.newegg.com/insider/sitemap_index.xml",
+    "https://www.newegg.com/Shopping-Tools-USA.xml",
+    "https://www.newegg.com/xmlsitemap/sitemaps_promos_USA.xml"
+   ],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "banggood.com",
+   "robots_try": [
+    [
+     "https://www.banggood.com",
+     "TimeoutError",
+     15.1
+    ],
+    [
+     "https://banggood.com",
+     "TimeoutError",
+     15.2
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "microless.com",
+   "robots_try": [
+    [
+     "https://www.microless.com",
+     403,
+     0.1
+    ],
+    [
+     "https://microless.com",
+     403,
+     0.0
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "bhphotovideo.com",
+   "robots_try": [
+    [
+     "https://www.bhphotovideo.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.bhphotovideo.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.bhphotovideo.com/SiteMapIndex.xml",
+    "https://www.bhphotovideo.com/explora/sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 2,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "walmart.com",
+   "robots_try": [
+    [
+     "https://www.walmart.com",
+     200,
+     0.2
+    ]
+   ],
+   "base": "https://www.walmart.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.walmart.com/sitemap_category.xml",
+    "https://www.walmart.com/sitemap_store_main.xml",
+    "https://www.walmart.com/help/sitemap_gm.xml",
+    "https://www.walmart.com/sitemap_browse_fst.xml",
+    "https://www.walmart.com/sitemap_store_dept.xml",
+    "https://www.walmart.com/sitemap_tp_legacy.xml"
+   ],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.walmart.com/sitemap_store_main_other.xml.gz",
+     "https://www.walmart.com/sitemap_store_main_discount.xml.gz",
+     "https://www.walmart.com/sitemap_store_main_supercenter.xml.gz",
+     "https://www.walmart.com/sitemap_store_main_neighborhood.xml.gz"
+    ],
+    "url_count": 17361,
+    "url_sample": [
+     "https://www.walmart.com/cp/6-security-screws/5892873",
+     "https://www.walmart.com/cp/apple-ipad-announce/3148492",
+     "https://www.walmart.com/cp/asthma/3793675",
+     "https://www.walmart.com/cp/everstart/8517945"
+    ]
+   },
+   "page": {
+    "url": "https://www.walmart.com/cp/outdoor-products/4516600",
+    "status": 200,
+    "secs": 1.1,
+    "bytes": 15195,
+    "price": null,
+    "method": null,
+    "price_hints": []
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "temu.com",
+   "robots_try": [
+    [
+     "https://www.temu.com",
+     200,
+     0.0
+    ]
+   ],
+   "base": "https://www.temu.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.temu.com/sitemap-index.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "sharafdg.com",
+   "robots_try": [
+    [
+     "https://www.sharafdg.com",
+     403,
+     0.1
+    ],
+    [
+     "https://sharafdg.com",
+     403,
+     0.1
+    ]
+   ],
+   "verdict": "unreachable/refused"
+  },
+  {
+   "domain": "carrefouruae.com",
+   "robots_try": [
+    [
+     "https://www.carrefouruae.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.carrefouruae.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  },
+  {
+   "domain": "jumia.com.eg",
+   "robots_try": [
+    [
+     "https://www.jumia.com.eg",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.jumia.com.eg",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://static.jumia.com.eg/index-sitemap.xml",
+    "https://www.jumia.com.eg/slp/nc/sitemap/sitemap.xml",
+    "https://www.jumia.com.eg/blog/wp-sitemap.xml"
+   ],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://static.jumia.com.eg/brands-sitemap-1.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-2.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-3.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-AR-1.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-AR-2.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-AR-3.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap-AR.xml.gz",
+     "https://static.jumia.com.eg/brands-sitemap.xml.gz",
+     "https://static.jumia.com.eg/categories-sitemap-AR.xml.gz",
+     "https://static.jumia.com.eg/categories-sitemap.xml.gz",
+     "https://static.jumia.com.eg/mlps-sitemap-1.xml.gz",
+     "https://static.jumia.com.eg/mlps-sitemap-AR-1.xml.gz"
+    ],
+    "url_count": 155126,
+    "url_sample": [
+     "https://www.jumia.com.eg/beauty-styling-products/ingenuity/",
+     "https://www.jumia.com.eg/health-beauty/ingenuity/",
+     "https://www.jumia.com.eg/baby-diaper-creams/desitin/",
+     "https://www.jumia.com.eg/baby-skincare/desitin/"
+    ]
+   },
+   "page": {
+    "url": "https://www.jumia.com.eg/hair-styling-styling-products-d/karesse/",
+    "status": 403,
+    "secs": 0.0,
+    "bytes": 0
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "lazada.com.my",
+   "robots_try": [
+    [
+     "https://www.lazada.com.my",
+     200,
+     0.3
+    ]
+   ],
+   "base": "https://www.lazada.com.my",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [],
+   "sitemap": {
+    "files_read": 6,
+    "children_sample": [
+     "https://www.lazada.com.my/sitemap-products-order-last-30days-morethan0.xml",
+     "https://www.lazada.com.my/sitemap-pdp-aib-test-20240826.xml",
+     "https://www.lazada.com.my/sitemap-pdp-freeshipping-100.xml",
+     "https://www.lazada.com.my/sitemap-tag-semrush-top-sv-20250626.xml",
+     "https://www.lazada.com.my/sitemap-pdp-basic.xml",
+     "https://www.lazada.com.my/sitemap-tag-l30d-dau-gt150-20240516.xml",
+     "https://www.lazada.com.my/sitemap-tag-proved-20230513-p01bisvz.xml",
+     "https://www.lazada.com.my/pdp-tmall-sitemap.xml",
+     "https://www.lazada.com.my/sitemap-categories-basic.xml",
+     "https://www.lazada.com.my/sitemap-pdp-lazmall-100.xml",
+     "https://www.lazada.com.my/sitemap-pdp-weak-20230513-se9bcjn6.xml",
+     "https://www.lazada.com.my/sitemap-tag-basic.xml"
+    ],
+    "url_count": 40000,
+    "url_sample": [
+     "https://www.lazada.com.my/products/cobi-toy-block-toy-japanese-army-fighter-132-hien-hien-ki-61-kawasaki-aircraft-type-3-fighter-324-pieces-lego-compatible-5740-i4650376633.html",
+     "https://www.lazada.com.my/products/extreme-dd-ddhifi-xlr44c-balanced-xlr-4pin-to-44mm-adapter-adapt-traditional-xlr-4pin-headphones-cables-to-44mm-terminated-devices-i4650798942.html",
+     "https://www.lazada.com.my/products/zanzea-korean-style-women-vintage-square-neck-blouses-floral-print-three-quarter-sleeve-thin-top-0616-i4651591771.html",
+     "https://www.lazada.com.my/products/kgasbt-korean-style-envelope-wallets-genuine-leather-portable-change-bag-fashion-coin-purse-women-long-clutch-bag-women-i4651909269.html"
+    ]
+   },
+   "page": {
+    "url": "https://www.lazada.com.my/products/tefin-terbinafine-hci-spray-fungal-treatment-10mgg-15ml-i4298333654.html",
+    "status": 200,
+    "secs": 0.3,
+    "bytes": 234644,
+    "price": null,
+    "method": null,
+    "price_hints": [
+     "k module\"></div><div id=\"module_product_price_v2\" class=\"pdp-block module\"><div class=\"pdp-mod-product-pri",
+     "oreMapToProps\":[\"primaryKey\",\"product\",\"price_grocer\",\"globalConfig\"]},\"type\":\"lzd/product-title\"},\"block-",
+     "type\":\"lzd/price-mask\"},\"module_product_price_v2\":{\"fields\":{\"path\":\"//g.lazcdn.com/g/lzdfe/pdp-modules/2.",
+     "od.js\",\"storeMapToProps\":[\"primaryKey\",\"price_grocer\"]},\"type\":\"lzd/redmart-product-price\"},\"module_promot",
+     "lzd/item-gallery-mini\"},\"module_product_price_v2_mini\":{\"fields\":{\"path\":\"//g.lazcdn.com/g/lzdfe/pdp-modul",
+     "lview\"},\"type\":\"Block\"},\"module_product_price_v2_etickets\":{\"fields\":{\"path\":\"//g.lazcdn.com/g/lzdfe/pdp-m"
+    ]
+   },
+   "verdict": "sitemap-no-price"
+  },
+  {
+   "domain": "shein.com",
+   "robots_try": [
+    [
+     "https://www.shein.com",
+     200,
+     0.1
+    ]
+   ],
+   "base": "https://www.shein.com",
+   "robots_allows_root": true,
+   "crawl_delay": null,
+   "robots_sitemaps": [
+    "https://www.shein.com/sitemap-index.xml"
+   ],
+   "sitemap": {
+    "files_read": 1,
+    "children_sample": [],
+    "url_count": 0,
+    "url_sample": []
+   },
+   "verdict": "no-products"
+  }
+ ]
+}
