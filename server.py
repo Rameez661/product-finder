@@ -21,13 +21,13 @@ import smart
 from sources import direct, health, serp
 from sources.common import JsonCache, http_get, load_config
 from sources.common import norm
-from sources.stores import LOCAL_STORES, store_by_word
+from sources.stores import LOCAL_STORES, store_by_word, store_site
 
 PORT = 8060
 STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static")
 MIME = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8",
         ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml", ".json": "application/json",
-        ".webmanifest": "application/manifest+json"}
+        ".webmanifest": "application/manifest+json", ".png": "image/png"}
 _fx_cache = JsonCache("fx", 6 * 3600)
 RESULT_TTL = 20 * 60
 DIRECT_LABEL = {"degraded": "site changed", "blocked": "blocked on this network", "refused": "store refused", "robots": "not allowed by robots.txt",
@@ -293,6 +293,7 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, health.summary())
         if u.path == "/api/stores":
             return self._send(200, {"local": [s["name"] for s in LOCAL_STORES],
+                                    "sites": {s["name"]: store_site(s) for s in LOCAL_STORES},
                                     "has_key": bool((load_config().get("serpapi_key") or "").strip())})
         path = "index.html" if u.path in ("/", "") else u.path.lstrip("/")
         full = os.path.normpath(os.path.join(STATIC, path))
@@ -322,8 +323,11 @@ def main():
     direct.warm(LOCAL_STORES)
     print(f"Product Finder is running: {url}   (Ctrl+C to stop)")
     if lan:
-        try:
-            ip = socket.gethostbyname(socket.gethostname())
+        try:  # the address of the network card that reaches the internet (the Wi-Fi one), not a virtual adapter
+            s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+            s.connect(("8.8.8.8", 80))
+            ip = s.getsockname()[0]
+            s.close()
             print(f"From your phone (same Wi-Fi): http://{ip}:{PORT}")
         except Exception:
             pass

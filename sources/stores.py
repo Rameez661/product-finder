@@ -35,6 +35,11 @@ LOCAL_STORES = [
 ]
 
 
+def store_site(st):
+    """Home page of a store, for links in the app."""
+    return st.get("base") or f"https://www.{st['domains'][0]}"
+
+
 def store_for_url(url):
     host = (urlparse(url).hostname or "").lower()
     for s in LOCAL_STORES:

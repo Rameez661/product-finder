@@ -15,7 +15,7 @@ sys.path.insert(0, ROOT)
 import smart  # noqa: E402
 from sources import direct  # noqa: E402
 from sources.common import DATA_DIR  # noqa: E402
-from sources.stores import LOCAL_STORES  # noqa: E402
+from sources.stores import LOCAL_STORES, store_site  # noqa: E402
 
 MAX_AGE_DAYS = 7  # older readings are left out of the hosted page
 
@@ -63,8 +63,9 @@ def main():
         pass
     out = os.path.join(sys.argv[1] if len(sys.argv) > 1 else HERE, "data.json")
     with open(out, "w", encoding="utf-8") as f:
-        f.write('{"time":%s,"stores":%s,"status":%s,"items":[\n' % (
-            json.dumps(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())), json.dumps(per_store), json.dumps(status)))
+        f.write('{"time":%s,"stores":%s,"status":%s,"sites":%s,"items":[\n' % (
+            json.dumps(time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())), json.dumps(per_store), json.dumps(status),
+            json.dumps({st["name"]: store_site(st) for st in LOCAL_STORES})))  # store home pages, shown as links
         f.write(",\n".join(json.dumps(d, ensure_ascii=False, separators=(",", ":")) for d in items))
         f.write("\n]}\n")
     print(f"{len(items)} products -> {out}", per_store, f"{os.path.getsize(out) / 1e6:.1f} MB")

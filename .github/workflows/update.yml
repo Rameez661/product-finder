@@ -50,7 +50,8 @@ jobs:
       - name: Build the site
         run: |
           mkdir -p _site
-          cp hosted/index.html _site/
+          cp hosted/index.html hosted/manifest.webmanifest hosted/sw.js _site/
+          cp hosted/icon.svg hosted/icon-192.png hosted/icon-512.png hosted/icon-maskable-512.png hosted/apple-touch-icon.png _site/
           python hosted/build_data.py _site
 
       - uses: actions/upload-pages-artifact@v3

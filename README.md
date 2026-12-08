@@ -9,6 +9,19 @@ store's own app).
 
 Prices change. Always confirm the price, PTA status and warranty on the store before buying.
 
+## Install it as a phone app
+
+The website is an installable app (PWA): it gets its own icon, opens full screen, and still opens offline with the
+last prices it downloaded. No computer needs to be running.
+
+- **Android (Chrome):** open the website and tap **Install app** at the top, or ⋮ → **Install app**.
+- **iPhone (Safari):** open the website, tap **Share**, then **Add to Home Screen**. The app's Install button shows these steps.
+- **Play Store / APK (optional):** paste the website address into https://www.pwabuilder.com to package the same app
+  as an Android app.
+
+The home screen lists every store the data comes from, as links to the store's website. Every product opens on the
+store's own page (on a phone, often in the store's app).
+
 ## What the search understands
 
 | You type | It understands |
@@ -128,7 +141,7 @@ The local app searches live. Stores that the current network blocks are shown as
 1. `snapshot.py` reads every store's product pages with the same polite rules, limited per store to
    3,000 pages or 40 minutes (`SNAPSHOT_MAX_PAGES`, `SNAPSHOT_MAX_MINUTES`).
 2. `hosted/build_data.py` writes `data.json` (prices read in the last 7 days).
-3. `hosted/index.html` and `data.json` are published to GitHub Pages.
+3. `hosted/index.html`, `data.json` and the app files (`manifest.webmanifest`, `sw.js`, icons) are published to GitHub Pages.
 
 Search, filters, grouping and Smart pick run in the browser. The website is **not live**: it is refreshed once a day.
 Stores that refuse GitHub's servers are listed under "Stores checked" at the bottom of the page.
@@ -150,4 +163,5 @@ Manual refresh: **Actions → Update prices and publish site → Run workflow**.
 - `snapshot.py`, `hosted/`: daily snapshot and the static website
 - `selftest.py`, `tests/`: checks
 - `static/`: the local app's screen (installable as a PWA)
+- `hosted/manifest.webmanifest`, `hosted/sw.js`, `hosted/*.png`: what makes the website installable and usable offline
 - `data/`: caches (not uploaded; delete to download everything again)

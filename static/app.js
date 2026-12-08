@@ -23,8 +23,13 @@ setTab(TAB, true);
 const start = new URLSearchParams(location.search);
 if (start.get("q")) { $("#q").value = start.get("q"); go(start.get("q")); }
 
+let SITES = {};  // store name -> home page
+const siteLink = (name) => { const u = SITES[name]; return /^https:\/\//i.test(u || "") ? u : null; };
+const storeLink = (name) => { const u = siteLink(name);
+  return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>` : esc(name); };
 fetch("api/stores").then((r) => r.json()).then((s) => {
-  $("#storeList").innerHTML = `<b>Local stores:</b> ${s.local.map(esc).join(", ")}.` +
+  SITES = s.sites || {};
+  $("#storeList").innerHTML = `<b>Data in websites se aata hai:</b> ${s.local.map(storeLink).join(", ")}.` +
     (s.has_key ? "" : ` <br>Stores are read directly wherever your network allows. A SerpApi key adds a Google fallback and the International tab (see README).`);
 }).catch(() => {});
 
@@ -255,7 +260,7 @@ function storesPanel(d) {
     degraded: "Site changed" };
   return `<details class="stores"${d.items.length ? "" : " open"}>
     <summary>Stores checked (${d.stores.filter((s) => s.status === "ok").length}/${d.stores.length})</summary>
-    ${d.stores.map((s) => `<div class="st"><span class="dot ${s.status}" title="${label[s.status]}"></span><b>${esc(s.name)}</b>
+    ${d.stores.map((s) => `<div class="st"><span class="dot ${s.status}" title="${label[s.status]}"></span><b>${storeLink(s.name)}</b>
       <span class="muted">${label[s.status]}${s.how ? " · " + esc(s.how) : ""}${s.note ? " · " + esc(s.note) : ""}</span></div>`).join("")}
   </details>`;
 }
