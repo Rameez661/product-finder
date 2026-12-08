@@ -9,6 +9,8 @@ on:
     paths-ignore:        # docs-only changes do not need a new price run
       - "README.md"
       - "**/*.md"
+      - "probe/**"                      # store probe has its own workflow
+      - ".github/workflows/probe.yml"
 
 permissions:
   contents: read

@@ -1,0 +1,34 @@
+name: Store probe (read-only check of which stores can be added)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "probe/**"
+      - ".github/workflows/probe.yml"
+
+permissions:
+  contents: write   # only to save the result file on the separate probe-results branch
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe stores (a few pages per store, robots.txt read first)
+        run: python probe/probe.py > probe-results.txt
+      - name: Save result on branch probe-results
+        run: |
+          mkdir /tmp/out && cp probe-results.txt /tmp/out/
+          cd /tmp/out
+          git init -q -b probe-results
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add probe-results.txt
+          git commit -qm "Store probe $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe-results
